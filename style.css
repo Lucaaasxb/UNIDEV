@@ -1,0 +1,31 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, .fw-bold {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1535909339361-9b7b780bb18b') center/cover no-repeat;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+.beneficio-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.beneficio-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
